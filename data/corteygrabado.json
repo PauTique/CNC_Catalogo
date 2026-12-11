@@ -1,0 +1,168 @@
+{
+  "titulo": "Corte y Grabado",
+  "subtitulo": "Corte y grabado láser a medida y en serie",
+  "banner": "images/bannercorteygrabado.png",
+  "minimoUnidades": 1,
+  "medidaMinima": 1,
+  "medidaMaxima": 100,
+  "formas": [
+    "Cuadrado",
+    "Redondo",
+    "Rectangular",
+    "Ovalado",
+    "Otro"
+  ],
+  "formasCuadradas": [
+    "Cuadrado",
+    "Redondo"
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Corte Láser",
+      "tipo": "Personalizado",
+      "descripcionBreve": "Corte láser a medida en el material que elijas",
+      "descripcionCompleta": "Corte láser de precisión en la forma y medida que necesites. Elegí el material, la forma, el alto y el ancho.",
+      "precioCm2": 6,
+      "imagenes": [
+        "corte.jpg"
+      ],
+      "sinStock": false,
+      "materiales": [
+        "Polyfan",
+        "Polyfan Espejado",
+        "MDF"
+      ],
+      "conObjeto": false,
+      "conForma": true,
+      "conMedidas": true,
+      "cantidadEditable": true,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "aCotizar": true,
+      "otrosDetalles": "Otros detalles"
+    },
+    {
+      "id": 2,
+      "nombre": "Grabado Láser",
+      "tipo": "Personalizado",
+      "descripcionBreve": "Grabado láser sobre tus objetos",
+      "descripcionCompleta": "Grabamos tu diseño sobre el objeto que nos indiques: vasos, yerbero, monedero, plato y más.",
+      "precio": 3000,
+      "imagenes": [
+        "grabado.jpg",
+        "grabado2.jpg",
+        "grabado3.jpg",
+        "grabado4.jpg",
+        "grabado5.jpg"
+      ],
+      "sinStock": false,
+      "materiales": [
+        "Polyfan",
+        "Polyfan Espejado",
+        "MDF"
+      ],
+      "conObjeto": true,
+      "conForma": false,
+      "conMedidas": false,
+      "cantidadEditable": true,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "aCotizar": true,
+      "etiquetaMaterial": "Material del objeto",
+      "otrosDetalles": "Otros detalles"
+    },
+    {
+      "id": 3,
+      "nombre": "Corte y Grabado Láser",
+      "tipo": "Personalizado",
+      "descripcionBreve": "Corte y grabado combinados en una sola pieza",
+      "descripcionCompleta": "Pieza cortada a medida con grabado láser. Elegí material, objeto a grabar, forma y medidas.",
+      "precioCm2": 9,
+      "imagenes": [
+        "corteygrabado.jpeg",
+        "corteygrabado.jpg",
+        "corteygrabado2.jpg"
+      ],
+      "sinStock": false,
+      "materiales": [
+        "Polyfan",
+        "Polyfan Espejado",
+        "MDF"
+      ],
+      "conObjeto": false,
+      "conForma": true,
+      "conMedidas": true,
+      "cantidadEditable": true,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "aCotizar": true,
+      "otrosDetalles": "Otros detalles"
+    },
+    {
+      "id": 4,
+      "nombre": "Reglas de costura",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Reglas de costura listas para usar",
+      "descripcionCompleta": "Reglas de costura fabricadas en serie. Indicá la cantidad que necesitás.",
+      "precio": 2500,
+      "imagenes": [
+        "corte reglas de costura.jpg"
+      ],
+      "sinStock": true,
+      "materiales": [],
+      "conObjeto": false,
+      "conForma": false,
+      "conMedidas": false,
+      "cantidadEditable": false,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "aCotizar": false,
+      "extras": [
+        {
+          "tipo": "checks",
+          "etiqueta": "Tipo de regla",
+          "opciones": [
+            "Regla recta o de modista",
+            "Escuadra o regla en \"L\"",
+            "Escalímetro o regla a escala",
+            "Regla de patchwork",
+            "Curva francesa",
+            "Sisómetro (o regla lágrima / gota)",
+            "Regla de cadera (o curva de cadera)",
+            "Regla de tiro (o curva sastre)",
+            "Regla multicurva"
+          ]
+        }
+      ],
+      "cantidadPorOpciones": true
+    },
+    {
+      "id": 5,
+      "nombre": "Multibase",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Multibase para tus proyectos",
+      "descripcionCompleta": "Multibase fabricada en serie. Indicá la cantidad que necesitás.",
+      "precio": 4000,
+      "imagenes": [
+        "Corte Multibase.jpg",
+        "Corte Multibase.png"
+      ],
+      "sinStock": true,
+      "materiales": [],
+      "conObjeto": false,
+      "conForma": false,
+      "conMedidas": false,
+      "cantidadEditable": false,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "aCotizar": false,
+      "extras": [
+        {
+          "tipo": "checks",
+          "etiqueta": "Nivel",
+          "opciones": [
+            "1er grado",
+            "2do grado"
+          ]
+        }
+      ],
+      "cantidadPorOpciones": true
+    }
+  ]
+}

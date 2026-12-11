@@ -1,0 +1,613 @@
+{
+  "titulo": "Etiquetas",
+  "subtitulo": "Reforzá tu marca con tu nombre y/o logo, eleva la percepción de calidad y diferencia tu producto con nuestras etiquetas.",
+  "banner": "images/bannerEtiquetas.png",
+  "minimoUnidades": 25,
+  "medidaMinima": 1,
+  "medidaMaxima": 10,
+  "redondeo": 5,
+  "materialesPrecio": {
+    "ecoSinBrillo": {
+      "nombre": "Eco sin brillo",
+      "const1": 59.05,
+      "const2": 1.68,
+      "const3": 3.42,
+      "const4": 8.85
+    },
+    "ecoMetal": {
+      "nombre": "Eco metal",
+      "const1": 52.15,
+      "const2": 4.9,
+      "const3": 6.15,
+      "const4": 8.65
+    },
+    "fibro": {
+      "nombre": "Fibro",
+      "const1": 62.15,
+      "const2": 4.9,
+      "const3": 6.15,
+      "const4": 8.65
+    },
+    "fibroVinilo": {
+      "nombre": "Fibro - vinilo",
+      "const1": 92.15,
+      "const2": 4.9,
+      "const3": 6.15,
+      "const4": 8.65
+    },
+    "acCristal": {
+      "nombre": "Ac. cristal",
+      "const1": 104.5,
+      "const2": 5.8,
+      "const3": 16.4,
+      "const4": 18.35
+    },
+    "acrilicoVinilo": {
+      "nombre": "Acrílico - vinilo",
+      "const1": 108.2,
+      "const2": 13.5,
+      "const3": 16.1,
+      "const4": 19.15
+    },
+    "bicapa": {
+      "nombre": "Bicapa",
+      "const1": 128.2,
+      "const2": 13.5,
+      "const3": 16.1,
+      "const4": 19.15
+    },
+    "acEspejo": {
+      "nombre": "Ac. espejo",
+      "const1": 95.4,
+      "const2": 18.2,
+      "const3": 26.5,
+      "const4": 38.4
+    },
+    "acEspejoRosa": {
+      "nombre": "Ac. espejo rosa",
+      "const1": 108.5,
+      "const2": 21.4,
+      "const3": 31.2,
+      "const4": 43.25
+    },
+    "acColorPleno": {
+      "nombre": "Ac. color pleno",
+      "const1": 118.5,
+      "const2": 21.4,
+      "const3": 31.2,
+      "const4": 43.25
+    }
+  },
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "PU Blanco ",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo blanco.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 2,
+      "nombre": "PU Beige",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo beige.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 3,
+      "nombre": "PU Marron Claro",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil",
+      "precioCm2": 40.0,
+      "imagenes": [
+		"sin brillo marron claro.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 4,
+      "nombre": "PU Camel",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto. bla",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo camel.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 5,
+      "nombre": "PU Cemento",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.bla bla.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo cemento.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 6,
+      "nombre": "PU Suela",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo suela.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 7,
+      "nombre": "PU Marron",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo marron.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 8,
+      "nombre": "PU Ladrillo",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo ladrillo.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 9,
+      "nombre": "PU Chocolate",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo chocolate.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 10,
+      "nombre": "PU Negro",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo negro.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 11,
+      "nombre": "PU Rosa BB",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo rosa bb.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 12,
+      "nombre": "PU Barbie",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo rosa barbie.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 13,
+      "nombre": "PU Chicle",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo rosa chicle.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 14,
+      "nombre": "PU Gris",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo gris.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 15,
+      "nombre": "PU Amarillo",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo amarillo.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 16,
+      "nombre": "PU Menta",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "EcocueroMenta.jpg"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    },
+    {
+      "id": 17,
+      "nombre": "Metalizado Champagne",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado champagne.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 18,
+      "nombre": "Metalizado Dorado",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado dorado.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 19,
+      "nombre": "Metalizado Hielo",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado hielo.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 20,
+      "nombre": "Metalizado Plata",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+       "metalizado plata.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 21,
+      "nombre": "Metalizado Verde",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado verde.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 22,
+      "nombre": "Metalizado Suela",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado suela.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 23,
+      "nombre": "Metalizado Plata Vieja",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado plata vieja.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 24,
+      "nombre": "Metalizado Espejo",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "MetalizadoEspejo.jpeg"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 25,
+      "nombre": "Metalizado Platino",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado platino.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 26,
+      "nombre": "Metalizado Negro",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado negro.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 27,
+      "nombre": "Metalizado Rosa",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 28,
+      "nombre": "Metalizado Tornasol",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado tornasol.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 29,
+      "nombre": "Metalizado Violeta",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado violeta.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 30,
+      "nombre": "Metalizado Celeste",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado celeste.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 31,
+      "nombre": "Metalizado Azul",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. Acabado metalizado. ",
+      "descripcionBreve": "Material flexible y versátil con acabado metalizado, ideal para etiquetas personalizadas con corte y grabado láser. Aporta brillo, elegancia y un toque moderno que destaca la identidad de cada marca.",
+      "precioCm2": 44.0,
+      "imagenes": [
+        "metalizado azul.png"
+      ],
+      "material": "PU Metalizado",
+      "sinStock": false,
+      "materialPrecio": "ecoMetal"
+    },
+    {
+      "id": 32,
+      "nombre": "MDF",
+      "descripcionCompleta": "Fibrofacil 3mm · Liviano, liso y homogeneo · Acabado artesanal",
+      "descripcionBreve": "Material de madera prensada, ideal para etiquetas personalizadas con corte y grabado láser. Su acabado natural aporta calidez y un estilo artesanal, creando piezas únicas que destacan la identidad de cada marca.",
+      "precioCm2": 875.0,
+      "imagenes": [
+        "mdf.png"
+      ],
+      "material": "MDF",
+      "sinStock": false,
+      "materialPrecio": "fibro"
+    },
+    {
+      "id": 33,
+      "nombre": "MDF con vinilo",
+      "descripcionCompleta": "Fibrofacil 3mm · Liviano, liso y homogeneo · Acabado artesanal",
+      "descripcionBreve": "Material de madera prensada, ideal para etiquetas personalizadas con corte y grabado láser. Su acabado natural aporta calidez y un estilo artesanal, creando piezas únicas que destacan la identidad de cada marca.",
+      "precioCm2": 875.0,
+      "imagenes": [
+        "MDF con vinilo.png"
+      ],
+      "material": "MDF",
+      "sinStock": false,
+      "materialPrecio": "fibroVinilo"
+    },
+    {
+      "id": 34,
+      "nombre": "Acrilico Cristal",
+      "descripcionCompleta": "Rígido · Liviano · Versátil · Variedad de colores y transparencias",
+      "descripcionBreve": "Material rígido y versátil, disponible en diferentes colores y transparencias. Ideal para etiquetas personalizadas con corte y grabado láser, logrando diseños modernos, prolijos y con excelente definición.",
+      "precioCm2": 875.0,
+      "imagenes": ["acrilico cristal.png"
+      ],
+      "material": "Acrilico",
+      "sinStock": false,
+      "materialPrecio": "acCristal"
+    },
+    {
+      "id": 36,
+      "nombre": "Acrilico Vinilo",
+      "descripcionCompleta": "Rígido · Liviano · Versátil · Variedad de colores y transparencias",
+      "descripcionBreve": "Material rígido y versátil, disponible en diferentes colores y transparencias. Ideal para etiquetas personalizadas con corte y grabado láser, logrando diseños modernos, prolijos y con excelente definición.",
+      "precioCm2": 875.0,
+      "imagenes": [
+	  "acrilico con vinilo.png"
+      ],
+      "material": "Acrilico",
+      "sinStock": false,
+      "materialPrecio": "acrilicoVinilo"
+    },
+    {
+      "id": 37,
+      "nombre": "Acrilico Espejo Dorado",
+      "descripcionCompleta": "Rígido · Liviano · Versátil · Variedad de colores y transparencias",
+      "descripcionBreve": "Material rígido y versátil, disponible en diferentes colores y transparencias. Ideal para etiquetas personalizadas con corte y grabado láser, logrando diseños modernos, prolijos y con excelente definición.",
+      "precioCm2": 875.0,
+      "imagenes": [
+        "espejo dorado.png"
+      ],
+      "material": "Acrilico",
+      "sinStock": false,
+      "materialPrecio": "acEspejo"
+    },
+    {
+      "id": 37,
+      "nombre": "Acrilico Espejo Plata",
+      "descripcionCompleta": "Rígido · Liviano · Versátil · Variedad de colores y transparencias",
+      "descripcionBreve": "Material rígido y versátil, disponible en diferentes colores y transparencias. Ideal para etiquetas personalizadas con corte y grabado láser, logrando diseños modernos, prolijos y con excelente definición.",
+      "precioCm2": 875.0,
+      "imagenes": [
+       "espejo plata.png"
+      ],
+      "material": "Acrilico",
+      "sinStock": false,
+      "materialPrecio": "acEspejo"
+    },
+    {
+      "id": 38,
+      "nombre": "Acrilico Rosa",
+      "descripcionCompleta": "Rígido · Liviano · Versátil · Variedad de colores y transparencias",
+      "descripcionBreve": "Material rígido y versátil, disponible en diferentes colores y transparencias. Ideal para etiquetas personalizadas con corte y grabado láser, logrando diseños modernos, prolijos y con excelente definición.",
+      "precioCm2": 875.0,
+      "imagenes": [
+        "AcrilicoRosa.jpeg"
+      ],
+      "material": "Acrilico",
+      "sinStock": false,
+      "materialPrecio": "acEspejoRosa"
+    },
+    {
+      "id": 39,
+      "nombre": "Acrilico Color Pleno",
+      "descripcionCompleta": "Rígido · Liviano · Versátil · Variedad de colores y transparencias",
+      "descripcionBreve": "Material rígido y versátil, disponible en diferentes colores y transparencias. Ideal para etiquetas personalizadas con corte y grabado láser, logrando diseños modernos, prolijos y con excelente definición.",
+      "precioCm2": 875.0,
+      "imagenes": [
+        "acrilico pleno.png"
+      ],
+      "material": "Acrilico",
+      "sinStock": false,
+      "materialPrecio": "acColorPleno"
+    },
+    {
+      "id": 40,
+      "nombre": "Bicapa",
+      "descripcionCompleta": "Rígido · Resistente · Dos capas de color · Grabado de contraste",
+      "descripcionBreve": "Material acrílico de dos capas de color, ideal para etiquetas personalizadas con corte y grabado láser. Su grabado revela el color de la capa inferior, creando diseños definidos, duraderos y con excelente contraste.",
+      "precioCm2": 875.0,
+      "imagenes": [
+        "Bicapa.jpeg"
+      ],
+      "material": "Bicapa",
+      "sinStock": false,
+      "materialPrecio": "bicapa"
+    },
+    {
+      "id": 35,
+      "nombre": "PU Manzana",
+      "descripcionCompleta": "Cuero sintético PU, suave, flexible y ligero. ",
+      "descripcionBreve": "Material flexible y versátil, ideal para etiquetas personalizadas con corte y grabado láser. Aporta textura, calidez y un acabado distintivo a cada producto.",
+      "precioCm2": 40.0,
+      "imagenes": [
+        "sin brillo verde manzana.png"
+      ],
+      "material": "PU",
+      "sinStock": false,
+      "materialPrecio": "ecoSinBrillo"
+    }
+  ]
+}

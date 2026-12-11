@@ -1,0 +1,12 @@
+{
+  "popupDiseno": {
+    "titulo": "Tengo el diseño",
+    "parrafos": [
+      "Para ver si tu logo es apto para grabado láser chequeá esto de un vistazo:",
+      "EL DISEÑO: Debe ser simple. Si tiene líneas muy finas o sombras, en grabados pequeños se borra o se empasta.",
+      "(⚠️ No uses vectorizador automático de IA, ese sistema entrega archivos que traban las máquinas)",
+      "La máquina no lee imágenes  de CANVA o PDF, debe estar digitalizado en formato Corel Draw 2021 o Adobe Illustrator"
+    ],
+    "textoBoton": "Volver al carrito"
+  }
+}

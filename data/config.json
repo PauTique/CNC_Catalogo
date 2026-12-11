@@ -1,0 +1,66 @@
+{
+  "titulo": "Home",
+  "subtitulo": "Diseño, Corte y Grabado Laser",
+  "banner": "images/banner.png",
+  "whatsapp": "5493876182498",
+  "simboloMoneda": "$",
+  "quienesSomos": {
+    "titulo": "¿Quiénes somos?",
+    "imagen": "images/quienes-somos.jpg",
+    "texto": "Somos emprendedores que brindamos soluciones innovadoras y personalizadas en diseño y fabricación de productos dirigidas principalmente a emprendedores y PyMEs de Salta. Utilizamos tecnología de vanguardia, incluyendo corte y grabado láser, junto con materiales de alta calidad, garantizando productos precisos, duraderos y adaptados a las necesidades específicas de cada cliente. Además, estamos comprometidos con la excelencia en el servicio, puntualidad en las entregas y sustenibilidad ambiental."
+  },
+  "dondeEstamos": {
+    "titulo": "¿Dónde estamos?",
+    "whatsapp": {
+      "texto": "WhatsApp",
+      "mensaje": "Hola! Quisiera hacer una consulta."
+    },
+    "instagram": {
+      "texto": "Instagram",
+      "url": "https://www.instagram.com/diseno_cnc"
+    },
+    "facebook": {
+      "texto": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=100088624066647"
+    },
+    "direccion": {
+      "texto": "J A Fernandez 669 Salta, Argentina",
+      "url": "google.com/maps/place/J.+A.+Fernández+671,+A4400+Salta/@-24.7990255,-65.4017232,17z/data=!4m6!3m5!1s0x941bc375f9be33d5:0xcca5bff46013bf86!8m2!3d-24.7990826!4d-65.3991466!16s%2Fg%2F11st946s0x?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D"
+    }
+  },
+  "queHacemos": {
+    "titulo": "¿Qué hacemos?"
+  },
+  "paginas": {
+    "carteleria": {
+      "modo": "contenido",
+      "mostrarEnMenu": true,
+      "mostrarEnInicio": true
+    },
+    "corteygrabado": {
+      "modo": "contenido",
+      "mostrarEnMenu": true,
+      "mostrarEnInicio": true
+    },
+    "etiquetas": {
+      "modo": "contenido",
+      "mostrarEnMenu": true,
+      "mostrarEnInicio": true
+    },
+    "juegos": {
+      "modo": "proximamente",
+      "mostrarEnMenu": true,
+      "mostrarEnInicio": true
+    },
+    "premios": {
+      "modo": "proximamente",
+      "mostrarEnMenu": true,
+      "mostrarEnInicio": true
+    },
+    "navidad": {
+      "modo": "contenido",
+      "mostrarEnMenu": true,
+      "mostrarEnInicio": true
+    }
+  }
+}

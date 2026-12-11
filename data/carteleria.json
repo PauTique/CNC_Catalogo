@@ -1,0 +1,226 @@
+{
+  "titulo": "Cartelería",
+  "subtitulo": "Carteles y letras a medida",
+  "banner": "images/bannercarteleria.png",
+  "minimoUnidades": 1,
+  "medidaMinima": 1,
+  "medidaMaxima": 100,
+  "formas": [
+    "Cuadrado",
+    "Redondo",
+    "Rectangular",
+    "Ovalado",
+    "Otro"
+  ],
+  "formasCuadradas": [
+    "Cuadrado",
+    "Redondo"
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Letras Corpóreas",
+      "descripcionBreve": "Letras con volumen para fachadas y locales",
+      "descripcionCompleta": "Letras corpóreas cortadas a medida, con volumen. Ideales para fachadas, recepciones y locales comerciales. Podés elegir el material y sumar la instalación.",
+      "precioCm2": 15,
+      "imagenes": [
+        "Carteleria Letras Corporeas (1).jpg",
+        "Carteleria Letras Corporeas (2).jpg",
+        "Carteleria Letras Corporeas (3).jpg",
+        "Carteleria Letras Corporeas.jpg"
+      ],
+      "sinStock": false,
+      "materiales": [
+        "Polyfan",
+        "Polyfan Espejado",
+        "MDF"
+      ],
+      "conForma": false,
+      "conInstalacion": true,
+      "cantidadEditable": true,
+      "etiquetaCantidad": "Cantidad de Letras",
+      "extras": [
+        {
+          "tipo": "sino",
+          "etiqueta": "Lleva revestimiento"
+        }
+      ],
+      "tipo": "Personalizado"
+    },
+    {
+      "id": 2,
+      "nombre": "Cartel Neon Led",
+      "descripcionBreve": "Cartel luminoso con tecnología LED",
+      "descripcionCompleta": "Cartel tipo neón con iluminación LED de bajo consumo. Un efecto luminoso para destacar tu marca en cualquier ambiente. Podés sumar la instalación.",
+      "precioCm2": 30,
+      "imagenes": [
+        "Carteleria Cartel Neon (1).jpg",
+        "Carteleria Cartel Neon (2).jpg"
+      ],
+      "sinStock": false,
+      "materiales": [],
+      "conForma": false,
+      "conInstalacion": true,
+      "cantidadEditable": false,
+      "tipo": "Personalizado"
+    },
+    {
+      "id": 3,
+      "nombre": "Cartel Logo",
+      "descripcionBreve": "Tu logo en el material y la forma que elijas",
+      "descripcionCompleta": "Cartel con el logo de tu marca, cortado a medida. Elegí el material y la forma que mejor se adapten a tu espacio.",
+      "precioCm2": 10,
+      "imagenes": [
+        "Carteleria cuadro logo (1).jpg",
+        "Carteleria cuadro logo (2).jpg",
+        "Carteleria cuadro logo (3).jpg",
+        "Carteleria cuadro logo (4).jpg",
+        "Carteleria cuadro logo (5).jpg"
+      ],
+      "sinStock": false,
+      "materiales": [
+        "Polyfan",
+        "Polyfan Espejado",
+        "MDF"
+      ],
+      "conForma": true,
+      "conInstalacion": false,
+      "cantidadEditable": false,
+      "extras": [
+        {
+          "tipo": "select",
+          "etiqueta": "Cantidad de capas",
+          "opciones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "defecto": 1
+        }
+      ],
+      "tipo": "Personalizado"
+    },
+    {
+      "id": 4,
+      "nombre": "Cartel QR",
+      "descripcionBreve": "Cartel con código QR para tu menú o contacto",
+      "descripcionCompleta": "Cartel con código QR listo para escanear: menú, redes, catálogo o datos de contacto. Elegí el material y la forma.",
+      "precioCm2": 8,
+      "imagenes": [
+        "Carteleria Cartel QR (1).jpg",
+        "Carteleria Cartel QR (2).jpg",
+        "Carteleria Cartel QR (3).jpg"
+      ],
+      "sinStock": false,
+      "materiales": [
+        "Polyfan",
+        "Polyfan Espejado",
+        "MDF",
+        "Acrílico"
+      ],
+      "conForma": true,
+      "conInstalacion": false,
+      "cantidadEditable": false,
+      "extras": [
+        {
+          "tipo": "radio",
+          "etiqueta": "Tipo presentación",
+          "opciones": [
+            "Solo QR",
+            "Icono y QR"
+          ],
+          "defecto": "Solo QR",
+          "enLinea": true
+        },
+        {
+          "tipo": "select",
+          "etiqueta": "Cantidad de QR",
+          "opciones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "defecto": 1
+        }
+      ],
+      "tipo": "Personalizado"
+    },
+    {
+      "id": 5,
+      "nombre": "Abierto/Cerrado/Vuelvo en 5",
+      "descripcionBreve": "Cartel informativo, liviano",
+      "descripcionCompleta": "Cartel informativo ideal para colgar en la puerta de tu local",
+      "precioCm2": 8,
+      "imagenes": [
+        "carteleria abierto-cerrado (1).jpg",
+        "carteleria abierto-cerrado (2).jpg"
+      ],
+      "sinStock": false,
+      "materiales": [
+        "Polyfan",
+        "Polyfan Espejado",
+        "MDF",
+        "Acrílico"
+      ],
+      "conForma": true,
+      "conInstalacion": false,
+      "cantidadEditable": false,
+      "extras": [
+        {
+          "tipo": "select",
+          "etiqueta": "Cantidad de capas",
+          "opciones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "defecto": 1
+        }
+      ],
+      "tipo": "Personalizado"
+    },
+    {
+      "id": 6,
+      "nombre": "Señalizacion",
+      "descripcionBreve": "Cartel informativo, liviano",
+      "descripcionCompleta": "Cartel informativo ideal para colgar en la puerta de tu local",
+      "precioCm2": 8,
+      "imagenes": [
+        "señalizacion1.jpg",
+        "señalizacion2.jpg",
+        "señalizacion3.jpg",
+        "señalizacion4.jpg"
+      ],
+      "sinStock": false,
+      "materiales": [
+        "Polyfan",
+        "Polyfan Espejado",
+        "MDF",
+        "Acrílico"
+      ],
+      "conForma": true,
+      "conInstalacion": false,
+      "cantidadEditable": false,
+      "extras": [
+        {
+          "tipo": "select",
+          "etiqueta": "Cantidad de capas",
+          "opciones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "defecto": 1
+        }
+      ],
+      "tipo": "Personalizado"
+    }
+  ],
+  "aCotizar": true,
+  "etiquetaMaterial": "Material Principal",
+  "otrosDetalles": "Otros detalles del cartel"
+}

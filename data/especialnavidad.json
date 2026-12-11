@@ -1,0 +1,249 @@
+{
+  "titulo": "🎄 Especial Navidad",
+  "subtitulo": "Regalos y adornos navideños",
+  "minimoUnidades": 1,
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Cortante de Galletas",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Cortantes de galletas con formas navideñas",
+      "descripcionCompleta": "Cortantes de galletas con formas navideñas (de 9 cm). Elegí el diseño que más te guste.",
+      "precio": 2500,
+      "imagenes": [
+        "Navidad Cortante  (1).jpg",
+        "Navidad Cortante  (2).jpg",
+        "Navidad Cortante  (3).jpg",
+        "Navidad Cortante  (4).jpg",
+        "Navidad Cortante  (5).jpg",
+        "Navidad Cortante  (6).jpg",
+        "Navidad Cortante  (7).jpg",
+        "Navidad Cortante  (8).jpg",
+        "Navidad Cortante  (9).jpg",
+        "Navidad Cortante  (10).jpg"
+      ],
+      "sinStock": false,
+      "cantidadEditable": false,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "extras": [
+        {
+          "tipo": "checks",
+          "etiqueta": "Diseño",
+          "opciones": [
+            "Arbol de navidad",
+            "Baston",
+            "Bota navideña",
+            "Campanas",
+            "Esfera clasica",
+            "Esfera calada",
+            "Galletita de jengibre",
+            "Muerdago",
+            "Muñeco de nieve",
+            "Papa noel",
+            "Reno"
+          ]
+        }
+      ],
+      "conMedidas": false,
+      "cantidadPorOpciones": true,
+      "descuentos": [
+        {
+          "cantidad": 5,
+          "precio": 12000
+        },
+        {
+          "cantidad": 11,
+          "precio": 27000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Adornos arbolito",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Adornos personalizados para el arbolito",
+      "descripcionCompleta": "Adornos para colgar en el arbolito, personalizados con el nombre que elijas.",
+      "precio": 3500,
+      "imagenes": [
+        "Navidad esferas.png",
+        "Navidad mascotas.png",
+        "Navidad Adornos arbolito  (2).jpg",
+        "Navidad Adornos arbolito  (1).jpg"
+      ],
+      "sinStock": false,
+      "cantidadEditable": false,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "extras": [
+        {
+          "tipo": "checks",
+          "etiqueta": "Modelo",
+          "opciones": [
+            "Huella",
+            "Hueso",
+            "Gato",
+            "'Esfera'",
+            "Gato Angel",
+            "Perro Angel"
+          ],
+          "conTexto": true,
+          "placeholderTexto": "Nombre"
+        }
+      ],
+      "conMedidas": false,
+      "cantidadPorOpciones": true
+    },
+    {
+      "id": 3,
+      "nombre": "Figuras Polyfan",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Figuras navideñas en Polyfan",
+      "descripcionCompleta": "Figuras navideñas cortadas en Polyfan. Elegí el personaje.",
+      "precio": 4000,
+      "imagenes": [
+        "Navidad Figuras (1).jpg"
+      ],
+      "sinStock": false,
+      "cantidadEditable": false,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "extras": [
+        {
+          "tipo": "radio",
+          "etiqueta": "Figura",
+          "opciones": [
+            "Reno",
+            "Papá Noel",
+            "Grinch",
+            "Arbolito"
+          ],
+          "defecto": "Reno"
+        },
+        {
+          "tipo": "medida",
+          "etiqueta": "Altura",
+          "unidad": "m",
+          "min": 0.5,
+          "max": 1.5,
+          "nota": "El ancho dependerá de la altura para no deformar la figura"
+        }
+      ],
+      "conMedidas": false,
+      "aCotizar": true
+    },
+    {
+      "id": 4,
+      "nombre": "Vinilo de papel",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Vinilo de papel navideño",
+      "descripcionCompleta": "Vinilo de papel con diseños navideños para decorar ventanas o vitrinas.",
+      "precio": 3000,
+      "imagenes": [
+        "Navidad Vinilo.jpg"
+      ],
+      "sinStock": false,
+      "cantidadEditable": false,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "extras": [
+        {
+          "tipo": "medida",
+          "etiqueta": "Ancho",
+          "unidad": "m",
+          "min": 0.5,
+          "max": 1.5,
+          "nota": "El alto dependerá del ancho para no deformar la figura"
+        }
+      ],
+      "conMedidas": false,
+      "aCotizar": true
+    },
+    {
+      "id": 5,
+      "nombre": "Set estrellas",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Set de estrellas decorativas",
+      "descripcionCompleta": "Set de 6 estrellas decorativas para el árbol o la casa.",
+      "precio": 3200,
+      "imagenes": [
+        "Navidad Set Estrellas (2).png",
+        "Navidad Set Estrellas (1).png",
+        "Navidad Set Estrellas (3).png",
+        "Navidad Set Estrellas (4).png",
+        "Navidad Set Estrellas (5).png",
+        "Navidad Set Estrellas (6).png",
+        "Navidad Set Estrellas (7).png",
+        "Navidad Set Estrellas (8).png"
+      ],
+      "sinStock": false,
+      "cantidadEditable": false,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "extras": [
+        {
+          "tipo": "checks",
+          "etiqueta": "Opciones",
+          "opciones": [
+            "Todas iguales",
+            "Todas diferentes"
+          ]
+        }
+      ],
+      "conMedidas": false
+    },
+    {
+      "id": 6,
+      "nombre": "Set tarjetas",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Set de tarjetas decorativas",
+      "descripcionCompleta": "Set 8 tarjetas con motivos navideños.",
+      "precio": 3200,
+      "imagenes": [
+        "Navidad Tags.png",
+        "Navidad Tags (1).jpg"
+      ],
+      "sinStock": false,
+      "cantidadEditable": true,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "extras": [],
+      "conMedidas": false
+    },
+    {
+      "id": 7,
+      "nombre": "Arbolitos de mesa",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Set de tarjetas decorativas",
+      "descripcionCompleta": "Arbolitos para decorar tu mesa navideña.",
+      "precio": 3200,
+      "imagenes": [
+        "Navidad Arbolito (1).png",
+        "Navidad Arbolito (2).png"
+      ],
+      "sinStock": false,
+      "cantidadEditable": false,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "extras": [
+        {
+          "tipo": "checks",
+          "etiqueta": "Opciones",
+          "opciones": [
+            "Triangulo (Arbolito 1)",
+            "Pino (Arbolito 2)"
+          ]
+        }],
+      "conMedidas": false
+    },
+    {
+      "id": 8,
+      "nombre": "Casita de Navidad",
+      "tipo": "De catálogo",
+      "descripcionBreve": "Set de tarjetas decorativas",
+      "descripcionCompleta": "Casita de carton  de 30cm de altura, techo goma eva glitter (para armar) no incluye luces ni arbolitos ",
+      "precio": 3200,
+      "imagenes": [
+        "Navidad casita.jpeg"
+      ],
+      "sinStock": false,
+      "cantidadEditable": true,
+      "etiquetaCantidad": "Cantidad de unidades",
+      "extras": [],
+      "conMedidas": false
+    }
+  ]
+}
